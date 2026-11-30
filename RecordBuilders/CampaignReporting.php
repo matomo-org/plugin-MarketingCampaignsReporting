@@ -157,7 +157,7 @@ class CampaignReporting extends RecordBuilder
                 }, $idGoals));
                 $additionalSelects[] = 'log_conversion.idgoal + 1 AS ' . self::GOAL_PARTITION_COLUMN;
             }
-            $query = $logAggregator->queryConversionsByDimension($dimensions, $whereClause, $additionalSelects, [], $rankingQuery, true, true);
+            $query = $this->queryConversionsByDimension($logAggregator, $dimensions, $whereClause, $additionalSelects, $rankingQuery);
         } else {
             // core orders by visits only for a ranking query; without one, the capped record must still
             // see the biggest labels first
@@ -354,6 +354,48 @@ class CampaignReporting extends RecordBuilder
             $dimensions[self::LABEL_ALIAS_PREFIX . $column] = sprintf($expression, "$table.$column");
         }
         return $dimensions;
+    }
+
+    /**
+     * The query of LogAggregator::queryConversionsByDimension(), ordered by conversions: core leaves it
+     * unordered, so a ranking query, or a capped record, would keep arbitrary labels rather than the biggest.
+     *
+     * @param array<string, string> $dimensions
+     * @param string[] $additionalSelects
+     * @return \Zend_Db_Statement
+     */
+    private function queryConversionsByDimension(
+        LogAggregator $logAggregator,
+        array $dimensions,
+        string $whereClause,
+        array $additionalSelects,
+        RankingQuery|false $rankingQuery
+    ) {
+        $table = LogAggregator::LOG_CONVERSION_TABLE;
+        $metrics = LogAggregator::getConversionsMetricFields();
+
+        $selects = ["$table." . LogAggregator::IDGOAL_FIELD . ' AS `' . LogAggregator::IDGOAL_FIELD . '`'];
+        foreach ($dimensions as $alias => $expression) {
+            $selects[] = "$expression AS `$alias`";
+        }
+        foreach ($metrics as $metricId => $expression) {
+            $selects[] = "$expression AS `$metricId`";
+        }
+
+        $query = $logAggregator->generateQuery(
+            implode(', ', array_merge($selects, $additionalSelects)),
+            [['table' => $table, 'useIndex' => 'index_idsite_datetime']],
+            $logAggregator->getWhereStatement($table, LogAggregator::CONVERSION_DATETIME_FIELD, $whereClause),
+            implode(', ', array_merge(["$table." . LogAggregator::IDGOAL_FIELD], array_keys($dimensions))),
+            '`' . Metrics::INDEX_GOAL_NB_CONVERSIONS . '` DESC'
+        );
+
+        if ($rankingQuery) {
+            $rankingQuery->addColumn(array_keys($metrics), 'sum');
+            $query['sql'] = $rankingQuery->generateRankingQuery($query['sql']);
+        }
+
+        return $logAggregator->getDb()->query($query['sql'], $query['bind']);
     }
 
     /**

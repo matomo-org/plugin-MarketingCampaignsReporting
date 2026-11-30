@@ -171,7 +171,7 @@ class CampaignReportingRecordBuilderTest extends IntegrationTestCase
         Config::getInstance()->General['datatable_archiving_maximum_rows_subtable_referrers'] = 5;
         $tracker = $this->getTracker();
         $visitNumber = 0;
-        // 55 combinations against a limit of 40, so whatever order the unordered conversions query returns,
+        // 55 combinations against a limit of 40, so however the conversions query orders the equal ones,
         // some of "refunds"' keywords are ranked past the limit
         for ($i = 1; $i <= 10; $i++) {
             for ($j = 0; $j < 2; $j++) {
@@ -192,6 +192,24 @@ class CampaignReportingRecordBuilderTest extends IntegrationTestCase
             $revenue += $row->getColumn(Metrics::INDEX_GOALS)[$this->idGoal][Metrics::INDEX_GOAL_REVENUE] ?? 0;
         }
         $this->assertEquals(-90, $revenue);
+    }
+
+    public function testAggregateRanksConversionsBiggestFirst(): void
+    {
+        $tracker = $this->getTracker();
+        // more campaigns than the ranking limit, each with one conversion, then a bigger one tracked last
+        for ($i = 1; $i <= 50; $i++) {
+            $this->addVisit($tracker, $i, "mtm_campaign=camp$i&mtm_source=src&mtm_medium=med", false);
+        }
+        for ($i = 51; $i <= 53; $i++) {
+            $this->addVisit($tracker, $i, 'mtm_campaign=zlate&mtm_source=src&mtm_medium=med', false);
+        }
+        $records = $this->aggregate();
+
+        $late = $records[Archiver::CAMPAIGN_NAME_RECORD_NAME]->getRowFromLabel('zlate');
+        $this->assertNotEmpty($late);
+        $goals = $late->getColumn(Metrics::INDEX_GOALS) ?: [];
+        $this->assertSame(3, (int) ($goals[$this->idGoal][Metrics::INDEX_GOAL_NB_CONVERSIONS] ?? 0));
     }
 
     public function testAggregateAddsNoVisitsToSubtableOfRowWhoseVisitsAreInOthers(): void
