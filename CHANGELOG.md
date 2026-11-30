@@ -2,6 +2,7 @@
 
 #### 5.2.4
 - Fixed PHP 8.4 deprecation notices
+- Reduced memory use when archiving campaign reports for days with a very large number of distinct campaigns, fixed unique visitors being over-counted in daily campaign reports, and campaign values that differ only in accents, or in case when case is kept, are now reported as separate rows
 
 #### 5.2.3 - 2026-10-05
 - Fixed AI Assistant visits being split into multiple visits when campaign value masking is enabled
