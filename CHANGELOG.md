@@ -1,5 +1,8 @@
 ## Changelog
 
+#### 5.2.4
+- Fixed PHP 8.4 deprecation notices
+
 #### 5.2.3 - 2026-10-05
 - Fixed AI Assistant visits being split into multiple visits when campaign value masking is enabled
 
