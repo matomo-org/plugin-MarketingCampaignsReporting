@@ -1,10 +1,25 @@
 {
     "MarketingCampaignsReporting": {
         "CampaignId": "מזהה קמפיין",
+        "CampaignIds": "מזהי קמפיין",
         "CombinedKeywordContent": "חיפוש שאילתא - תוכן",
+        "CombinedSourceMedium": "מקור - אמצעי הגעה",
+        "CombinedSourcesMediums": "מקור הקמפיין - אמצעי הגעה",
+        "Content": "תוכן הקמפיין",
         "Contents": "תוכן קמפיין",
+        "DoNotChangeCaseOfUtmParametersDescription": "כאשר האפשרות מופעלת, Matomo שומר על הרישיות המקורית של פרמטרי הקמפיין כדי להבטיח תאימות לשירותי צד שלישי כגון Google. כאשר היא מושבתת, כל פרמטרי הקמפיין מומרים לאותיות קטנות.",
+        "DoNotChangeCaseOfUtmParametersTitle": "שמירת הרישיות של פרמטרי הקמפיין",
+        "Group": "קבוצת הקמפיין",
+        "Groups": "קבוצות הקמפיין",
+        "Keyword": "מילת מפתח בקמפיין",
         "Keywords": "חיפוש קמפיין",
+        "Medium": "אמצעי ההגעה בקמפיין",
+        "Mediums": "אמצעי ההגעה בקמפיין",
         "Name": "שם קמפיין",
-        "Names": "שמות קמפיין"
+        "Names": "שמות קמפיין",
+        "Placement": "מיקום הקמפיין",
+        "Placements": "מיקומי הקמפיין",
+        "Source": "מקור הקמפיין",
+        "Sources": "מקורות הקמפיין"
     }
 }
