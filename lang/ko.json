@@ -1,13 +1,25 @@
 {
     "MarketingCampaignsReporting": {
-        "CombinedSourceMedium": "소스 - 매체",
         "CampaignId": "캠페인 아이디",
+        "CampaignIds": "캠페인 ID",
         "CombinedKeywordContent": "키워드 - 내용",
-        "Names": "캠페인 이름들",
-        "Keywords": "캠페인 키워드들",
-        "Sources": "캠페인 소스들",
-        "Mediums": "캠페인 매체들",
+        "CombinedSourceMedium": "소스 - 매체",
+        "CombinedSourcesMediums": "캠페인 소스 - 매체",
+        "Content": "캠페인 콘텐츠",
         "Contents": "캠페인 내용들",
-        "CombinedSourcesMediums": "캠페인 소스 - 매체"
+        "DoNotChangeCaseOfUtmParametersDescription": "활성화하면 Google과 같은 타사 서비스와의 호환성을 위해 캠페인 매개변수의 원래 대소문자를 유지합니다. 비활성화하면 모든 캠페인 매개변수를 소문자로 변환합니다.",
+        "DoNotChangeCaseOfUtmParametersTitle": "캠페인 매개변수의 대소문자 유지",
+        "Group": "캠페인 그룹",
+        "Groups": "캠페인 그룹",
+        "Keyword": "캠페인 키워드",
+        "Keywords": "캠페인 키워드들",
+        "Medium": "캠페인 매체",
+        "Mediums": "캠페인 매체들",
+        "Name": "캠페인 이름",
+        "Names": "캠페인 이름들",
+        "Placement": "캠페인 게재 위치",
+        "Placements": "캠페인 게재 위치",
+        "Source": "캠페인 출처",
+        "Sources": "캠페인 소스들"
     }
 }
