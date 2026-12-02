@@ -1,13 +1,25 @@
 {
     "MarketingCampaignsReporting": {
-        "CombinedSourceMedium": "المصدر - الوسيلة",
         "CampaignId": "معرّف الحملة",
+        "CampaignIds": "معرّفات الحملات",
         "CombinedKeywordContent": "الكلمة الأساسية - المحتوى",
-        "Names": "أسماء الحملة",
-        "Keywords": "الكلمات الأساسية للحملة",
-        "Sources": "مصادر الحملة",
-        "Mediums": "وسائل الحملة",
+        "CombinedSourceMedium": "المصدر - الوسيلة",
+        "CombinedSourcesMediums": "مصدر - وسيلة الحملة",
+        "Content": "محتوى الحملة",
         "Contents": "محتويات الحملة",
-        "CombinedSourcesMediums": "مصدر - وسيلة الحملة"
+        "DoNotChangeCaseOfUtmParametersDescription": "عند التفعيل، سيحافظ Matomo على حالة الأحرف الأصلية لمعلمات الحملة لضمان التوافق مع خدمات الجهات الخارجية مثل Google. وعند التعطيل، ستُحوّل جميع معلمات الحملة إلى أحرف صغيرة.",
+        "DoNotChangeCaseOfUtmParametersTitle": "الحفاظ على حالة الأحرف في معلمات الحملة",
+        "Group": "مجموعة الحملات",
+        "Groups": "مجموعات الحملات",
+        "Keyword": "الكلمة الرئيسية للحملة",
+        "Keywords": "الكلمات الأساسية للحملة",
+        "Medium": "وسيط الحملة",
+        "Mediums": "وسائل الحملة",
+        "Name": "اسم الحملة",
+        "Names": "أسماء الحملة",
+        "Placement": "موضع الحملة",
+        "Placements": "مواضع الحملات",
+        "Source": "مصدر الحملة",
+        "Sources": "مصادر الحملة"
     }
 }
