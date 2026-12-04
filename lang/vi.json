@@ -1,7 +1,25 @@
 {
     "MarketingCampaignsReporting": {
+        "CampaignId": "ID chiến dịch",
+        "CampaignIds": "ID chiến dịch",
+        "CombinedKeywordContent": "Từ khóa - Nội dung",
+        "CombinedSourceMedium": "Nguồn - Phương tiện",
+        "CombinedSourcesMediums": "Nguồn - Phương tiện chiến dịch",
+        "Content": "Nội dung chiến dịch",
+        "Contents": "Nội dung chiến dịch",
+        "DoNotChangeCaseOfUtmParametersDescription": "Khi được bật, Matomo giữ nguyên chữ hoa/chữ thường ban đầu của các tham số chiến dịch để bảo đảm tương thích với dịch vụ bên thứ ba như Google. Nếu tắt, tất cả tham số chiến dịch sẽ được chuyển thành chữ thường.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Giữ nguyên chữ hoa/chữ thường của tham số chiến dịch",
+        "Group": "Nhóm chiến dịch",
+        "Groups": "Nhóm chiến dịch",
         "Keyword": "Từ khóa",
+        "Keywords": "Từ khóa chiến dịch",
+        "Medium": "Phương tiện chiến dịch",
+        "Mediums": "Phương tiện chiến dịch",
         "Name": "Tên",
-        "Source": "Mã nguồn"
+        "Names": "Tên chiến dịch",
+        "Placement": "Vị trí hiển thị chiến dịch",
+        "Placements": "Vị trí hiển thị chiến dịch",
+        "Source": "Mã nguồn",
+        "Sources": "Nguồn chiến dịch"
     }
 }
