@@ -1,6 +1,25 @@
 {
     "MarketingCampaignsReporting": {
+        "CampaignId": "ID แคมเปญ",
+        "CampaignIds": "ID แคมเปญ",
+        "CombinedKeywordContent": "คำค้น - เนื้อหา",
+        "CombinedSourceMedium": "แหล่งที่มา - สื่อ",
+        "CombinedSourcesMediums": "แหล่งที่มา - สื่อของแคมเปญ",
+        "Content": "เนื้อหาของแคมเปญ",
+        "Contents": "เนื้อหาของแคมเปญ",
+        "DoNotChangeCaseOfUtmParametersDescription": "เมื่อเปิดใช้งาน Matomo จะคงตัวพิมพ์ใหญ่และเล็กเดิมของพารามิเตอร์แคมเปญ เพื่อให้เข้ากันได้กับบริการภายนอก เช่น Google หากปิดใช้งาน พารามิเตอร์แคมเปญทั้งหมดจะถูกแปลงเป็นตัวพิมพ์เล็ก",
+        "DoNotChangeCaseOfUtmParametersTitle": "คงตัวพิมพ์ใหญ่และเล็กของพารามิเตอร์แคมเปญ",
+        "Group": "กลุ่มแคมเปญ",
+        "Groups": "กลุ่มแคมเปญ",
         "Keyword": "คีย์เวิร์ด",
-        "Name": "ชื่อ"
+        "Keywords": "คำค้นของแคมเปญ",
+        "Medium": "สื่อของแคมเปญ",
+        "Mediums": "สื่อของแคมเปญ",
+        "Name": "ชื่อ",
+        "Names": "ชื่อแคมเปญ",
+        "Placement": "ตำแหน่งแสดงแคมเปญ",
+        "Placements": "ตำแหน่งแสดงแคมเปญ",
+        "Source": "แหล่งที่มาของแคมเปญ",
+        "Sources": "แหล่งที่มาของแคมเปญ"
     }
 }
