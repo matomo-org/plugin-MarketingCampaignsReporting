@@ -1,6 +1,6 @@
 ## Changelog
 
-#### 5.2.4
+#### 5.2.4 - 2026-12-07
 - Fixed PHP 8.4 deprecation notices
 - Reduced memory use when archiving campaign reports for days with a very large number of distinct campaigns, fixed unique visitors being over-counted in daily campaign reports, and campaign values that differ only in accents, or in case when case is kept, are now reported as separate rows
 
