@@ -1,6 +1,25 @@
 {
     "MarketingCampaignsReporting": {
         "CampaignId": "Kampaania ID",
-        "Names": "Kampaaniate nimed"
+        "CampaignIds": "Kampaaniate ID-d",
+        "CombinedKeywordContent": "Võtmesõna - sisu",
+        "CombinedSourceMedium": "Allikas - meedium",
+        "CombinedSourcesMediums": "Kampaania allikas - meedium",
+        "Content": "Kampaania sisu",
+        "Contents": "Kampaaniate sisu",
+        "DoNotChangeCaseOfUtmParametersDescription": "Kui see on lubatud, säilitab Matomo kampaaniaparameetrite algse tähesuuruse, et tagada ühilduvus kolmandate osapoolte teenustega, näiteks Google'iga. Kui see on keelatud, teisendatakse kõik kampaaniaparameetrid väiketähtedeks.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Säilita kampaaniaparameetrite tähesuurus",
+        "Group": "Kampaaniarühm",
+        "Groups": "Kampaaniarühmad",
+        "Keyword": "Kampaania võtmesõna",
+        "Keywords": "Kampaaniate võtmesõnad",
+        "Medium": "Kampaania meedium",
+        "Mediums": "Kampaaniameediumid",
+        "Name": "Kampaania nimi",
+        "Names": "Kampaaniate nimed",
+        "Placement": "Kampaania paigutus",
+        "Placements": "Kampaaniate paigutused",
+        "Source": "Kampaania allikas",
+        "Sources": "Kampaaniate allikad"
     }
 }
