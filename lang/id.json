@@ -7,6 +7,8 @@
         "CombinedSourcesMediums": "Sumber Kampanye - Media",
         "Content": "Konten Kampanye",
         "Contents": "Konten Kampanye",
+        "DoNotChangeCaseOfUtmParametersDescription": "Jika diaktifkan, Matomo akan mempertahankan huruf besar/kecil asli parameter kampanye untuk memastikan kompatibilitas dengan layanan pihak ketiga seperti Google. Jika dinonaktifkan, semua parameter kampanye akan diubah menjadi huruf kecil.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Pertahankan huruf besar/kecil parameter kampanye",
         "Group": "Grup Kampanye",
         "Groups": "Grup Kampanye",
         "Keyword": "Kata Kunci Kampanye",

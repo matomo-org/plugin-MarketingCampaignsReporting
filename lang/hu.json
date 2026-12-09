@@ -1,7 +1,25 @@
 {
     "MarketingCampaignsReporting": {
+        "CampaignId": "Kampányazonosító",
+        "CampaignIds": "Kampányazonosítók",
+        "CombinedKeywordContent": "Kulcsszó – tartalom",
+        "CombinedSourceMedium": "Forrás – médium",
+        "CombinedSourcesMediums": "Kampányforrás – médium",
+        "Content": "Kampánytartalom",
+        "Contents": "Kampánytartalmak",
+        "DoNotChangeCaseOfUtmParametersDescription": "Ha engedélyezve van, a Matomo megőrzi a kampányparaméterek eredeti kis- és nagybetűit, hogy biztosítsa a kompatibilitást a külső szolgáltatásokkal, például a Google-lel. Ha le van tiltva, minden kampányparaméter kisbetűssé alakul.",
+        "DoNotChangeCaseOfUtmParametersTitle": "A kampányparaméterek kis- és nagybetűinek megőrzése",
+        "Group": "Kampánycsoport",
+        "Groups": "Kampánycsoportok",
         "Keyword": "Kulcsszó",
+        "Keywords": "Kampánykulcsszavak",
+        "Medium": "Kampánymédium",
+        "Mediums": "Kampánymédiumok",
         "Name": "Név",
-        "Source": "Forrás"
+        "Names": "Kampánynevek",
+        "Placement": "Kampányelhelyezés",
+        "Placements": "Kampányelhelyezések",
+        "Source": "Forrás",
+        "Sources": "Kampányforrások"
     }
 }
