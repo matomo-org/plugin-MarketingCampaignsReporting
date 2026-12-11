@@ -1,8 +1,25 @@
 {
     "MarketingCampaignsReporting": {
+        "CampaignId": "Kampanijos ID",
+        "CampaignIds": "Kampanijų ID",
+        "CombinedKeywordContent": "Raktažodis – turinys",
+        "CombinedSourceMedium": "Šaltinis – terpė",
+        "CombinedSourcesMediums": "Kampanijos šaltinis – terpė",
         "Content": "Turinys",
+        "Contents": "Kampanijų turinys",
+        "DoNotChangeCaseOfUtmParametersDescription": "Įjungus šią parinktį, Matomo išlaikys originalias kampanijos parametrų didžiąsias ir mažąsias raides, kad užtikrintų suderinamumą su trečiųjų šalių paslaugomis, pavyzdžiui, Google. Išjungus šią parinktį, visų kampanijos parametrų raidės bus pakeistos mažosiomis.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Išlaikyti kampanijos parametrų didžiąsias ir mažąsias raides",
+        "Group": "Kampanijos grupė",
+        "Groups": "Kampanijų grupės",
         "Keyword": "Raktinis žodis",
+        "Keywords": "Kampanijų raktažodžiai",
+        "Medium": "Kampanijos terpė",
+        "Mediums": "Kampanijų terpės",
         "Name": "Pavadinimas",
-        "Source": "Šaltinis"
+        "Names": "Kampanijų pavadinimai",
+        "Placement": "Kampanijos rodymo vieta",
+        "Placements": "Kampanijų rodymo vietos",
+        "Source": "Šaltinis",
+        "Sources": "Kampanijų šaltiniai"
     }
 }
