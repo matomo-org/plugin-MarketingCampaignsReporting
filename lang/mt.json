@@ -1,1 +1,25 @@
-{}
+{
+    "MarketingCampaignsReporting": {
+        "CampaignId": "ID tal-Kampanja",
+        "CampaignIds": "IDs tal-Kampanji",
+        "CombinedKeywordContent": "Kelma Ewlenija - Kontenut",
+        "CombinedSourceMedium": "Sors - Mezz",
+        "CombinedSourcesMediums": "Sors - Mezz tal-Kampanja",
+        "Content": "Kontenut tal-Kampanja",
+        "Contents": "Kontenuti tal-Kampanji",
+        "DoNotChangeCaseOfUtmParametersDescription": "Meta jkun attivat, Matomo jżomm l-ittri kapitali oriġinali tal-parametri tal-kampanja biex tiġi żgurata l-kompatibbiltà ma' servizzi ta' terzi bħal Google. Jekk ikun diżattivat, il-parametri kollha tal-kampanja jiġu kkonvertiti f'ittri żgħar.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Żomm l-ittri kapitali tal-parametri tal-kampanja",
+        "Group": "Grupp tal-Kampanja",
+        "Groups": "Gruppi tal-Kampanji",
+        "Keyword": "Kelma Ewlenija tal-Kampanja",
+        "Keywords": "Kliem Ewlieni tal-Kampanji",
+        "Medium": "Mezz tal-Kampanja",
+        "Mediums": "Mezzi tal-Kampanji",
+        "Name": "Isem il-Kampanja",
+        "Names": "Ismijiet tal-Kampanji",
+        "Placement": "Pożizzjonament tal-Kampanja",
+        "Placements": "Pożizzjonamenti tal-Kampanji",
+        "Source": "Sors tal-Kampanja",
+        "Sources": "Sorsi tal-Kampanji"
+    }
+}
