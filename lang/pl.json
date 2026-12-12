@@ -1,13 +1,25 @@
 {
     "MarketingCampaignsReporting": {
-        "CombinedSourceMedium": "Źródło - Medium",
         "CampaignId": "ID kampanii",
+        "CampaignIds": "ID kampanii",
         "CombinedKeywordContent": "Słowo kluczowe - Zawartość",
-        "Names": "Nazwa Kampanii",
-        "Keywords": "Słowa kluczowe Kampanii",
-        "Sources": "Źródła Kampanii",
-        "Mediums": "Media Kampanii",
+        "CombinedSourceMedium": "Źródło - Medium",
+        "CombinedSourcesMediums": "Źródło Kampanii - Medium",
+        "Content": "Zawartość kampanii",
         "Contents": "Zawartość kampanii",
-        "CombinedSourcesMediums": "Źródło Kampanii - Medium"
+        "DoNotChangeCaseOfUtmParametersDescription": "Po włączeniu Matomo zachowa oryginalną wielkość liter w parametrach kampanii, aby zapewnić zgodność z usługami zewnętrznymi, takimi jak Google. Po wyłączeniu wszystkie parametry kampanii zostaną zamienione na małe litery.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Zachowuj wielkość liter w parametrach kampanii",
+        "Group": "Grupa kampanii",
+        "Groups": "Grupy kampanii",
+        "Keyword": "Słowo kluczowe kampanii",
+        "Keywords": "Słowa kluczowe Kampanii",
+        "Medium": "Medium kampanii",
+        "Mediums": "Media Kampanii",
+        "Name": "Nazwa kampanii",
+        "Names": "Nazwa Kampanii",
+        "Placement": "Umiejscowienie kampanii",
+        "Placements": "Umiejscowienia kampanii",
+        "Source": "Źródło kampanii",
+        "Sources": "Źródła Kampanii"
     }
 }
