@@ -1,6 +1,25 @@
 {
     "MarketingCampaignsReporting": {
+        "CampaignId": "Kampaņas ID",
+        "CampaignIds": "Kampaņu ID",
+        "CombinedKeywordContent": "Atslēgvārds — saturs",
+        "CombinedSourceMedium": "Avots — kanāls",
+        "CombinedSourcesMediums": "Kampaņas avots — kanāls",
+        "Content": "Kampaņas saturs",
+        "Contents": "Kampaņu saturs",
+        "DoNotChangeCaseOfUtmParametersDescription": "Ja iespējots, Matomo saglabās sākotnējo lielo un mazo burtu lietojumu kampaņu parametros, lai nodrošinātu saderību ar trešo pušu pakalpojumiem, piemēram, Google. Ja atspējots, visi kampaņu parametri tiks pārveidoti uz mazajiem burtiem.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Saglabāt kampaņas parametru lielo un mazo burtu lietojumu",
+        "Group": "Kampaņas grupa",
+        "Groups": "Kampaņu grupas",
         "Keyword": "Atslēgvārds",
-        "Name": "Vārds"
+        "Keywords": "Kampaņu atslēgvārdi",
+        "Medium": "Kampaņas kanāls",
+        "Mediums": "Kampaņu kanāli",
+        "Name": "Vārds",
+        "Names": "Kampaņu nosaukumi",
+        "Placement": "Kampaņas izvietojums",
+        "Placements": "Kampaņu izvietojumi",
+        "Source": "Kampaņas avots",
+        "Sources": "Kampaņu avoti"
     }
 }
