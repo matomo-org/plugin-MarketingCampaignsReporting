@@ -1,6 +1,25 @@
 {
     "MarketingCampaignsReporting": {
+        "CampaignId": "ID kampanje",
+        "CampaignIds": "ID-ovi kampanja",
+        "CombinedKeywordContent": "Ključna riječ - sadržaj",
+        "CombinedSourceMedium": "Izvor - medij",
+        "CombinedSourcesMediums": "Izvor kampanje - medij",
+        "Content": "Sadržaj kampanje",
+        "Contents": "Sadržaji kampanja",
+        "DoNotChangeCaseOfUtmParametersDescription": "Ako je omogućeno, Matomo zadržava izvorna velika i mala slova u parametrima kampanje radi kompatibilnosti s uslugama trećih strana poput Googlea. Ako je onemogućeno, svi se parametri kampanje pretvaraju u mala slova.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Zadrži velika i mala slova u parametrima kampanje",
+        "Group": "Grupa kampanje",
+        "Groups": "Grupe kampanja",
         "Keyword": "Ključna riječ kampanje",
-        "Name": "Ime"
+        "Keywords": "Ključne riječi kampanja",
+        "Medium": "Medij kampanje",
+        "Mediums": "Mediji kampanja",
+        "Name": "Ime",
+        "Names": "Nazivi kampanja",
+        "Placement": "Položaj kampanje",
+        "Placements": "Položaji kampanja",
+        "Source": "Izvor kampanje",
+        "Sources": "Izvori kampanja"
     }
 }
