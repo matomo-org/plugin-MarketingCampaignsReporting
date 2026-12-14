@@ -7,6 +7,8 @@
         "CombinedSourcesMediums": "Fonte da campanha - media",
         "Content": "Conteúdo da campanha",
         "Contents": "Conteúdos das campanhas",
+        "DoNotChangeCaseOfUtmParametersDescription": "Se a opção estiver ativada, o Matomo mantém a utilização original de maiúsculas e minúsculas nos parâmetros de campanha para garantir a compatibilidade com serviços de terceiros, como a Google. Se estiver desativada, todos os parâmetros de campanha serão convertidos para minúsculas.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Manter as maiúsculas e minúsculas dos parâmetros de campanha",
         "Group": "Grupo da campanha",
         "Groups": "Grupos da campanha",
         "Keyword": "Palavra-chave da campanha",
