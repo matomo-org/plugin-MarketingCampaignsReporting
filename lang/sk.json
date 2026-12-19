@@ -1,7 +1,25 @@
 {
     "MarketingCampaignsReporting": {
+        "CampaignId": "ID kampane",
+        "CampaignIds": "ID kampaní",
+        "CombinedKeywordContent": "Kľúčové slovo – obsah",
+        "CombinedSourceMedium": "Zdroj – médium",
+        "CombinedSourcesMediums": "Zdroj – médium kampane",
+        "Content": "Obsah kampane",
+        "Contents": "Obsah kampaní",
+        "DoNotChangeCaseOfUtmParametersDescription": "Ak je táto možnosť zapnutá, Matomo zachová pôvodné veľké a malé písmená v parametroch kampaní, aby bola zaistená kompatibilita so službami tretích strán, ako je Google. Ak je vypnutá, všetky parametre kampaní sa prevedú na malé písmená.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Zachovať veľké a malé písmená v parametroch kampaní",
+        "Group": "Skupina kampane",
+        "Groups": "Skupiny kampaní",
         "Keyword": "Kľúčové slovo",
+        "Keywords": "Kľúčové slová kampaní",
+        "Medium": "Médium kampane",
+        "Mediums": "Médiá kampaní",
         "Name": "Meno",
-        "Source": "Zdroj"
+        "Names": "Názvy kampaní",
+        "Placement": "Umiestnenie kampane",
+        "Placements": "Umiestnenia kampaní",
+        "Source": "Zdroj",
+        "Sources": "Zdroje kampaní"
     }
 }
