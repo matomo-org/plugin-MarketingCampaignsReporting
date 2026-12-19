@@ -1,12 +1,16 @@
 {
     "MarketingCampaignsReporting": {
         "CampaignId": "Id кампании",
+        "CampaignIds": "Идентификаторы кампаний",
         "CombinedKeywordContent": "Ключевое слово - Контент",
         "CombinedSourceMedium": "Источник - Канал",
         "CombinedSourcesMediums": "Источники - Каналы",
         "Content": "Контент кампании",
         "Contents": "Контенты кампании",
+        "DoNotChangeCaseOfUtmParametersDescription": "Если включено, Matomo сохраняет исходный регистр параметров кампаний для совместимости со сторонними сервисами, например Google. Если отключено, все параметры кампаний преобразуются в нижний регистр.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Сохранять регистр параметров кампаний",
         "Group": "Группа кампаний",
+        "Groups": "Группы кампаний",
         "Keyword": "Ключевое слово",
         "Keywords": "Ключевые слова кампаний",
         "Medium": "Канал кампании",
@@ -14,6 +18,7 @@
         "Name": "Имя кампании",
         "Names": "Имена кампаний",
         "Placement": "Размещение кампании",
+        "Placements": "Места размещения кампаний",
         "Source": "Источник кампании",
         "Sources": "Источники кампании"
     }
