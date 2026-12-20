@@ -1,6 +1,25 @@
 {
     "MarketingCampaignsReporting": {
+        "CampaignId": "Auðkenni herferðar",
+        "CampaignIds": "Auðkenni herferða",
+        "CombinedKeywordContent": "Leitarorð - Efni",
+        "CombinedSourceMedium": "Uppruni - Miðill",
+        "CombinedSourcesMediums": "Uppruni - miðill herferða",
+        "Content": "Efni herferðar",
+        "Contents": "Efni herferða",
+        "DoNotChangeCaseOfUtmParametersDescription": "Þegar þetta er virkt heldur Matomo upprunalegum hástöfum og lágstöfum í færibreytum herferða til að tryggja samhæfni við þjónustur þriðja aðila á borð við Google. Ef þetta er óvirkt verður öllum færibreytum herferða breytt í lágstafi.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Halda hástöfum og lágstöfum í færibreytum herferða",
+        "Group": "Hópur herferðar",
+        "Groups": "Hópar herferða",
         "Keyword": "Leitarorð",
-        "Name": "Nafn"
+        "Keywords": "Leitarorð herferða",
+        "Medium": "Miðill herferðar",
+        "Mediums": "Miðlar herferða",
+        "Name": "Nafn",
+        "Names": "Nöfn herferða",
+        "Placement": "Birtingarstaður herferðar",
+        "Placements": "Birtingarstaðir herferða",
+        "Source": "Uppruni herferðar",
+        "Sources": "Upprunar herferða"
     }
 }
