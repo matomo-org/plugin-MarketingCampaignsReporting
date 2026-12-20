@@ -1,7 +1,25 @@
 {
     "MarketingCampaignsReporting": {
+        "CampaignId": "ID kampanje",
+        "CampaignIds": "ID-ji kampanj",
+        "CombinedKeywordContent": "Ključna beseda – vsebina",
+        "CombinedSourceMedium": "Vir – medij",
+        "CombinedSourcesMediums": "Vir kampanje – medij",
+        "Content": "Vsebina kampanje",
+        "Contents": "Vsebine kampanj",
+        "DoNotChangeCaseOfUtmParametersDescription": "Če je omogočeno, Matomo ohrani izvirno rabo velikih in malih črk v parametrih kampanj za združljivost s storitvami drugih ponudnikov, kot je Google. Če je onemogočeno, se vsi parametri kampanj pretvorijo v male črke.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Ohrani velike in male črke parametrov kampanj",
+        "Group": "Skupina kampanje",
+        "Groups": "Skupine kampanj",
         "Keyword": "Ključna Beseda",
+        "Keywords": "Ključne besede kampanj",
+        "Medium": "Medij kampanje",
+        "Mediums": "Mediji kampanj",
         "Name": "Ime",
-        "Source": "Vir"
+        "Names": "Imena kampanj",
+        "Placement": "Umestitev kampanje",
+        "Placements": "Umestitve kampanj",
+        "Source": "Vir",
+        "Sources": "Viri kampanj"
     }
 }
