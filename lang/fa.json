@@ -1,7 +1,25 @@
 {
     "MarketingCampaignsReporting": {
+        "CampaignId": "شناسهٔ کمپین",
+        "CampaignIds": "شناسه‌های کمپین",
+        "CombinedKeywordContent": "کلیدواژه - محتوا",
+        "CombinedSourceMedium": "منبع - رسانه",
+        "CombinedSourcesMediums": "منبع - رسانهٔ کمپین",
+        "Content": "محتوای کمپین",
+        "Contents": "محتواهای کمپین",
+        "DoNotChangeCaseOfUtmParametersDescription": "اگر فعال باشد، Matomo بزرگی و کوچکی اصلی حروف پارامترهای کمپین را حفظ می‌کند تا سازگاری با خدمات شخص ثالث مانند Google تضمین شود. اگر غیرفعال باشد، همهٔ پارامترهای کمپین به حروف کوچک تبدیل می‌شوند.",
+        "DoNotChangeCaseOfUtmParametersTitle": "حفظ بزرگی و کوچکی حروف پارامترهای کمپین",
+        "Group": "گروه کمپین",
+        "Groups": "گروه‌های کمپین",
         "Keyword": "کلمه کلیدی",
+        "Keywords": "کلیدواژه‌های کمپین",
+        "Medium": "رسانهٔ کمپین",
+        "Mediums": "رسانه‌های کمپین",
         "Name": "نام",
-        "Source": "منبع"
+        "Names": "نام‌های کمپین",
+        "Placement": "محل نمایش کمپین",
+        "Placements": "محل‌های نمایش کمپین",
+        "Source": "منبع",
+        "Sources": "منابع کمپین"
     }
 }
