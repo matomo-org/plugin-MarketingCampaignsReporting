@@ -1,15 +1,25 @@
 {
     "MarketingCampaignsReporting": {
-        "Source": "Kampanjan lähde",
-        "Medium": "Kampanjan media",
-        "CombinedSourceMedium": "Lähde - media",
         "CampaignId": "Kampanjan ID",
+        "CampaignIds": "Kampanjan ID:t",
         "CombinedKeywordContent": "Avainsana - sisältö",
-        "Names": "Kampanjan nimet",
-        "Keywords": "Kampanjan avainsanat",
-        "Sources": "Kampanjan lähteet",
-        "Mediums": "Kampanjan mediat",
+        "CombinedSourceMedium": "Lähde - media",
+        "CombinedSourcesMediums": "Kampanjan lähde - media",
+        "Content": "Kampanjan sisältö",
         "Contents": "Kampanjan sisällöt",
-        "CombinedSourcesMediums": "Kampanjan lähde - media"
+        "DoNotChangeCaseOfUtmParametersDescription": "Kun tämä on käytössä, Matomo säilyttää kampanjaparametrien alkuperäisen kirjainkoon, jotta ne ovat yhteensopivia kolmansien osapuolten palvelujen, kuten Googlen, kanssa. Jos asetus on pois käytöstä, kaikki kampanjaparametrit muunnetaan pienaakkosiksi.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Säilytä kampanjaparametrien kirjainkoko",
+        "Group": "Kampanjan ryhmä",
+        "Groups": "Kampanjan ryhmät",
+        "Keyword": "Kampanjan avainsana",
+        "Keywords": "Kampanjan avainsanat",
+        "Medium": "Kampanjan media",
+        "Mediums": "Kampanjan mediat",
+        "Name": "Kampanjan nimi",
+        "Names": "Kampanjan nimet",
+        "Placement": "Kampanjan sijoittelu",
+        "Placements": "Kampanjan sijoittelut",
+        "Source": "Kampanjan lähde",
+        "Sources": "Kampanjan lähteet"
     }
 }
