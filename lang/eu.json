@@ -7,6 +7,8 @@
         "CombinedSourcesMediums": "Kanpainaren iturburua - Euskarria",
         "Content": "Kanpainaren edukia",
         "Contents": "Kanpainen edukiak",
+        "DoNotChangeCaseOfUtmParametersDescription": "Gaituta dagoenean, Matomok kanpaina-parametroen jatorrizko maiuskulak eta minuskulak mantenduko ditu, Google bezalako hirugarrenen zerbitzuekiko bateragarritasuna ziurtatzeko. Desgaituta badago, kanpaina-parametro guztiak minuskulara bihurtuko dira.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Mantendu kanpaina-parametroen maiuskulak eta minuskulak",
         "Group": "Kanpainaren taldea",
         "Groups": "Kanpainen taldeak",
         "Keyword": "Kanpainaren gako-hitza",
