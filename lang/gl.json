@@ -1,5 +1,25 @@
 {
     "MarketingCampaignsReporting": {
-        "Name": "Nome"
+        "CampaignId": "ID da campaña",
+        "CampaignIds": "ID das campañas",
+        "CombinedKeywordContent": "Palabra clave - Contido",
+        "CombinedSourceMedium": "Fonte - Medio",
+        "CombinedSourcesMediums": "Fonte - Medio da campaña",
+        "Content": "Contido da campaña",
+        "Contents": "Contidos das campañas",
+        "DoNotChangeCaseOfUtmParametersDescription": "Cando está activado, Matomo conserva as maiúsculas e minúsculas orixinais dos parámetros de campaña para garantir a compatibilidade con servizos de terceiros como Google. Se está desactivado, todos os parámetros de campaña convértense a minúsculas.",
+        "DoNotChangeCaseOfUtmParametersTitle": "Conservar as maiúsculas dos parámetros de campaña",
+        "Group": "Grupo da campaña",
+        "Groups": "Grupos das campañas",
+        "Keyword": "Palabra clave da campaña",
+        "Keywords": "Palabras clave das campañas",
+        "Medium": "Medio da campaña",
+        "Mediums": "Medios das campañas",
+        "Name": "Nome",
+        "Names": "Nomes das campañas",
+        "Placement": "Localización da campaña",
+        "Placements": "Localizacións das campañas",
+        "Source": "Fonte da campaña",
+        "Sources": "Fontes das campañas"
     }
 }
